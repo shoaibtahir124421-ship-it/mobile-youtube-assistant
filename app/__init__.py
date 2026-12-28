@@ -1,0 +1,1 @@
+"""Mobile YouTube assistant application."""
